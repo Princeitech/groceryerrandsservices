@@ -1,0 +1,50 @@
+Grocery Errand Service 🛒
+
+*A simple and efficient errand-running service for Koforidua residents.*
+
+📌 Overview
+Grocery Errand Service is designed to help busy individuals and families save time by handling their errands — from shopping to pharmacy runs — with same-day delivery.
+
+---
+
+✅ Features
+
+- 🛍️ Market & Supermarket Shopping  
+- 💊 Pharmacy Runs & Household Items  
+- 💡 Bill Payments for Quick Errands  
+- 📦 Bulk Orders for Homes & Events  
+- 🚚 Same-Day Delivery (Koforidua only)
+
+---
+
+🛠️ How It Works
+
+1. *Send your shopping list* via WhatsApp or call  
+2. *We do the shopping* for you  
+3. *Pay & receive your items* — easy and stress-free!
+
+---
+
+📍 Location
+
+*Koforidua, Ghana*
+
+📞 Call or WhatsApp: 0534462233 / 0206721518
+
+---
+
+💬 Tagline
+
+> *We shop, so you don’t have to!*
+
+---
+
+📦 Status
+
+Service is currently active in Koforidua only.
+
+---
+
+📝 License
+
+This project is owned and managed by the Grocery Errand Service team. All rights reserved.
